@@ -1,0 +1,22 @@
+[project]
+name = "coding-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11, <3.14"
+dependencies = [
+    "black>=26.5.1",
+    "fastapi>=0.136.3",
+    "isort>=8.0.1",
+    "langchain-core>=1.4.1",
+    "langchain-groq>=1.1.2",
+    "langgraph>=1.2.4",
+    "pydantic>=2.13.4",
+    "uvicorn>=0.49.0",
+]
+
+[tool.black]
+line-length = 79
+
+[tool.isort]
+profile = "black"
